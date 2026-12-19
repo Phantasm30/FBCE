@@ -163,6 +163,12 @@
                 Mouth: [{ Expression: "Grin", Duration: 4000 }],
             },
         },
+        Cuddle: {
+            Type: "Cuddle",
+            Duration: 1,
+            Expression: {
+            },
+        },
         Smile: {
             Type: "Smile",
             Duration: -1,
@@ -799,6 +805,7 @@
                 { Tester: /^ChatSelf-ItemButt-Spank$/u },
             ],
         },
+        { Event: "Cuddle", Type: "Activity", Matchers: [{ Tester: /^ChatOther-.*-Cuddle$/u }, { Tester: /^ChatSelf-.*-Cuddle$/u }] },
         {
             Event: "Hug",
             Type: "Activity",
