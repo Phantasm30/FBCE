@@ -1,5 +1,6 @@
 # FBCE
 
+WCE ver
 
 https://phantasm30.github.io/FBCE/fbceLoader.user.js
 
