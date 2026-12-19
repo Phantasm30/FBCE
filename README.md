@@ -10,6 +10,11 @@ javascript:(()=>{fetch('https://phantasm30.github.io/FBCE/FBCE.js').then(r=>r.te
 
 
 
+
+
+
+
+
 LCE ver
 
 https://phantasm30.github.io/FBCE/fbce_lceLoader.user.js
